@@ -1,0 +1,1100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frminvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:ui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dto\\createinvoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmmoneyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmmoneyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmmoneyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmmoneyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\implements\\categorydal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\implements\\invoicedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frminvoicelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frminvoicelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frminvoicelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frminvoicelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\implements\\invoicebul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dto\\invoicelistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\interfaces\\iinvoicebul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\interfaces\\iinvoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dto\\productlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\implements\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\implements\\productbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\interfaces\\iproductbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\interfaces\\iproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dto\\moneyreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\implements\\staffbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\implements\\staffdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\interfaces\\istaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\implements\\invoicedetaildal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dto\\invoiceitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\implements\\invoicedetailbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\implements\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\implements\\customerbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmstaff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\interfaces\\istaffbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\interfaces\\icustomerbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\implements\\categorybul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\interfaces\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\entities\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\frmcategory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:frmcategory.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\interfaces\\icategorybul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\interfaces\\icategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\entities\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\interfaces\\iinvoicedetailbul.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\interfaces\\iinvoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\dal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\qlbanhang_btl\\ui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{344A1172-B978-A3CB-44BF-B15E6902C6C7}|UI.csproj|solutionrelative:ui.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\bll.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BA1-7DB8-476F-BB75-465734271E2E}|..\\BLL\\BLL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD45EBC9-0707-437B-B4E6-131812B37781}|..\\DAL\\DAL.csproj|c:\\users\\admin\\documents\\baitaplon_ltnc\\dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmInvoice.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoice.cs",
+              "RelativeDocumentMoniker": "frmInvoice.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoice.cs",
+              "RelativeToolTip": "frmInvoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T15:10:12.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmInvoice.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoice.cs",
+              "RelativeDocumentMoniker": "frmInvoice.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoice.cs [Design]",
+              "RelativeToolTip": "frmInvoice.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T14:49:19.097Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Invoice.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Invoice.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Invoice.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:31:58.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UI.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\UI.csproj",
+              "RelativeDocumentMoniker": "UI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\UI.csproj",
+              "RelativeToolTip": "UI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:08:04.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCategory.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCategory.cs",
+              "RelativeDocumentMoniker": "frmCategory.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCategory.cs [Design]",
+              "RelativeToolTip": "frmCategory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:33:40.386Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateInvoiceDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\CreateInvoiceDTO.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\DTO\\CreateInvoiceDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\CreateInvoiceDTO.cs",
+              "RelativeToolTip": "..\\DAL\\DTO\\CreateInvoiceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:53:52.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMoneyReport.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMoneyReport.cs",
+              "RelativeDocumentMoniker": "frmMoneyReport.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMoneyReport.cs [Design]",
+              "RelativeToolTip": "frmMoneyReport.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:35:23.417Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmMoneyReport.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMoneyReport.cs",
+              "RelativeDocumentMoniker": "frmMoneyReport.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMoneyReport.cs",
+              "RelativeToolTip": "frmMoneyReport.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:52:48.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\CategoryDAL.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implements\\CategoryDAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\CategoryDAL.cs",
+              "RelativeToolTip": "..\\DAL\\Implements\\CategoryDAL.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwFcAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:41:42.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmProduct.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmProduct.cs",
+              "RelativeDocumentMoniker": "frmProduct.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmProduct.cs [Design]",
+              "RelativeToolTip": "frmProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T07:44:00.23Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmProduct.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmProduct.cs",
+              "RelativeDocumentMoniker": "frmProduct.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmProduct.cs",
+              "RelativeToolTip": "frmProduct.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAASwKQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T07:49:01.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmInvoiceList.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoiceList.cs",
+              "RelativeDocumentMoniker": "frmInvoiceList.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoiceList.cs [Design]",
+              "RelativeToolTip": "frmInvoiceList.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:21:49.624Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCustomer.cs",
+              "RelativeDocumentMoniker": "frmCustomer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCustomer.cs",
+              "RelativeToolTip": "frmCustomer.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T06:33:24.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmCategory.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCategory.cs",
+              "RelativeDocumentMoniker": "frmCategory.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCategory.cs",
+              "RelativeToolTip": "frmCategory.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAASwKUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T09:56:38.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InvoiceBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\InvoiceBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Implements\\InvoiceBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\InvoiceBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Implements\\InvoiceBUL.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAcwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T15:00:05.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvoiceDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\InvoiceDAL.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implements\\InvoiceDAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\InvoiceDAL.cs",
+              "RelativeToolTip": "..\\DAL\\Implements\\InvoiceDAL.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:21:49.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmInvoiceList.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoiceList.cs",
+              "RelativeDocumentMoniker": "frmInvoiceList.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmInvoiceList.cs",
+              "RelativeToolTip": "frmInvoiceList.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:29:33.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InvoiceListDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\InvoiceListDTO.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\DTO\\InvoiceListDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\InvoiceListDTO.cs",
+              "RelativeToolTip": "..\\DAL\\DTO\\InvoiceListDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T15:49:53.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "frmStaff.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmStaff.cs",
+              "RelativeDocumentMoniker": "frmStaff.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmStaff.cs",
+              "RelativeToolTip": "frmStaff.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAUwIEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:44:42.06Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IInvoiceBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IInvoiceBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\IInvoiceBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IInvoiceBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\IInvoiceBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:58:41.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IInvoice.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IInvoice.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\IInvoice.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IInvoice.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\IInvoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:17:39.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductListDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\ProductListDTO.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\DTO\\ProductListDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\ProductListDTO.cs",
+              "RelativeToolTip": "..\\DAL\\DTO\\ProductListDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:06:53.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Customer.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:29:59.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IProductBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IProductBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\IProductBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IProductBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\IProductBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T07:11:47.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\ProductDAL.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implements\\ProductDAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\ProductDAL.cs",
+              "RelativeToolTip": "..\\DAL\\Implements\\ProductDAL.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwFYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T06:29:44.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\ProductBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Implements\\ProductBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\ProductBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Implements\\ProductBUL.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAADwvz0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T07:13:57.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IProduct.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IProduct.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\IProduct.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IProduct.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\IProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T06:27:27.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MoneyReportDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\MoneyReportDTO.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\DTO\\MoneyReportDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\MoneyReportDTO.cs",
+              "RelativeToolTip": "..\\DAL\\DTO\\MoneyReportDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:07:57.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StaffDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\StaffDAL.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implements\\StaffDAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\StaffDAL.cs",
+              "RelativeToolTip": "..\\DAL\\Implements\\StaffDAL.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAswEYAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:23:42.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IStaff.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IStaff.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\IStaff.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IStaff.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\IStaff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T07:16:06.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StaffBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\StaffBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Implements\\StaffBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\StaffBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Implements\\StaffBUL.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAxwCoAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T07:01:18.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:38:43.26Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Category.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:22:52.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "InvoiceDetailDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\InvoiceDetailDAL.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implements\\InvoiceDetailDAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\InvoiceDetailDAL.cs",
+              "RelativeToolTip": "..\\DAL\\Implements\\InvoiceDetailDAL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:54:35.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "InvoiceItemDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\InvoiceItemDTO.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\DTO\\InvoiceItemDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DTO\\InvoiceItemDTO.cs",
+              "RelativeToolTip": "..\\DAL\\DTO\\InvoiceItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T14:52:44.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Contexts\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Contexts\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Contexts\\AppDBContext.cs",
+              "RelativeToolTip": "..\\DAL\\Contexts\\AppDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwDUAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:01:54.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "InvoiceDetailBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\InvoiceDetailBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Implements\\InvoiceDetailBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\InvoiceDetailBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Implements\\InvoiceDetailBUL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:47:03.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CustomerDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\CustomerDAL.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Implements\\CustomerDAL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Implements\\CustomerDAL.cs",
+              "RelativeToolTip": "..\\DAL\\Implements\\CustomerDAL.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAmwDwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T07:13:24.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CustomerBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\CustomerBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Implements\\CustomerBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\CustomerBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Implements\\CustomerBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T06:45:47.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T13:29:09.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAIAwwDkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:46:42.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "frmStaff.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmStaff.cs",
+              "RelativeDocumentMoniker": "frmStaff.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmStaff.cs [Design]",
+              "RelativeToolTip": "frmStaff.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T14:29:06.621Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IStaffBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IStaffBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\IStaffBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IStaffBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\IStaffBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T06:53:23.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ICustomerBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\ICustomerBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\ICustomerBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\ICustomerBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\ICustomerBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T06:44:46.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CategoryBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\CategoryBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Implements\\CategoryBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Implements\\CategoryBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Implements\\CategoryBUL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T07:44:39.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ICustomer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\ICustomer.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\ICustomer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\ICustomer.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\ICustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T07:09:21.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Staff.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Staff.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Staff.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Staff.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:31:04.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "frmCustomer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCustomer.cs",
+              "RelativeDocumentMoniker": "frmCustomer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCustomer.cs [Design]",
+              "RelativeToolTip": "frmCustomer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T04:42:06.785Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "..\\DAL\\DAL.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DAL.csproj",
+              "RelativeToolTip": "..\\DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:10:06.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "frmCategory.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCategory.Designer.cs",
+              "RelativeDocumentMoniker": "frmCategory.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\frmCategory.Designer.cs",
+              "RelativeToolTip": "frmCategory.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:51:04.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\App.config",
+              "RelativeDocumentMoniker": "..\\DAL\\App.config",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\App.config",
+              "RelativeToolTip": "..\\DAL\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-19T14:39:20.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ICategoryBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\ICategoryBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\ICategoryBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\ICategoryBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\ICategoryBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T07:43:21.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ICategory.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\ICategory.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\ICategory.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\ICategory.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\ICategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T03:23:42.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "..\\BLL\\BLL.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\BLL.csproj",
+              "RelativeToolTip": "..\\BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:00:03.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "InvoiceDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\InvoiceDetail.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\InvoiceDetail.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\InvoiceDetail.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\InvoiceDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:33:14.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Entities\\Product.cs",
+              "RelativeToolTip": "..\\DAL\\Entities\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T14:25:56.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IInvoiceDetailBUL.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IInvoiceDetailBUL.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Interfaces\\IInvoiceDetailBUL.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Interfaces\\IInvoiceDetailBUL.cs",
+              "RelativeToolTip": "..\\BLL\\Interfaces\\IInvoiceDetailBUL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T09:32:02.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IInvoiceDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IInvoiceDetail.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Interfaces\\IInvoiceDetail.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Interfaces\\IInvoiceDetail.cs",
+              "RelativeToolTip": "..\\DAL\\Interfaces\\IInvoiceDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T07:20:11.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-19T14:15:20.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "DAL",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "..\\DAL\\DAL.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\DAL.csproj",
+              "RelativeToolTip": "..\\DAL\\DAL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:08:01.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UI",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\UI.csproj",
+              "RelativeDocumentMoniker": "UI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\QLBanHang_BTL\\UI.csproj",
+              "RelativeToolTip": "UI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:08:07.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "BLL",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "..\\BLL\\BLL.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\BLL.csproj",
+              "RelativeToolTip": "..\\BLL\\BLL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:07:50.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\BLL\\Class1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\BLL\\Class1.cs",
+              "RelativeToolTip": "..\\BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:57:11.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\DAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Documents\\BaiTapLon_LTNC\\DAL\\Class1.cs",
+              "RelativeToolTip": "..\\DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T07:56:29.558Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 20,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
